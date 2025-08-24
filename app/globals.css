@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+
+/* THEME TOKENS */
+:root {
+  --bg: #0b0e13;
+  --fg: #e7eaf3;
+  --muted: #9aa3b2;
+  --brand: #7c5cff;
+  --card: rgba(255,255,255,0.05);
+  --card-border: rgba(255,255,255,0.10);
+  --input: rgba(0,0,0,0.40);
+}
+
+[data-theme='light'] {
+  --bg: #f6f7fb;
+  --fg: #0b0e13;
+  --muted: #546070;
+  --brand: #6c5cff;
+  --card: rgba(0,0,0,0.03);
+  --card-border: rgba(0,0,0,0.10);
+  --input: rgba(255,255,255,0.9);
+}
+
+body {
+  color: var(--fg);
+  background: radial-gradient(1200px 600px at 80% -10%, rgba(124,92,255,0.12), transparent),
+              radial-gradient(800px 400px at 10% 10%, rgba(46,220,199,0.10), transparent),
+              var(--bg);
+}
